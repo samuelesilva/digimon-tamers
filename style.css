@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap');
+
+body {
+    min-height: 100vh;
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1)), 
+        url(img/digital-num.gif);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+
+h2,button {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    
+}
+
+.container-body {
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+.container-inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.logo {
+    width: 300px;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    width: 100px;
+    height: 45px;
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+.btn-vermelho {
+    background-color: #D9483B;
+    transition: background-color 0.3s ease, transform 0.2s;
+
+}
+
+.btn-vermelho:hover {
+    filter: brightness(1.2); /* Aumenta o brilho da cor original */
+    transform: scale(1.05);  /* Dá um leve aumento no tamanho */
+}
+
+.btn-amarelo {
+    background-color: #F2D06B;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.btn-amarelo:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+.btn-verde {
+    background-color: #8CBF5D;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.btn-verde:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+.img-moster {
+    width: 60px;
+}
+
+.esconde-conectando {
+    display: none;
+}
+
+#conectando {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: none; /* Começa escondido */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Garante que fique por cima de tudo */
+}
+
+#conectando img {
+    width: 200px; /* Ajuste o tamanho do seu GIF */
+}
+
+.esconde-info {
+   display: none;
+}
+
+#info-digimon {
+    background-color: rgba(255, 255, 255, 0.089);
+    border: 2px solid #20bb358e;
+    color: white; 
+    padding: 10px;
+}
+
+#info-digimon h2 {
+    text-align: center;
+    margin: 0;
+}
+
+#img-digimon {
+    width: 250px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+#desc-digimon {
+   font-size: 18px;
+}
+
+#info-digimon button {
+   display: block;
+   height: 40px;
+   margin: auto;
+}
+
+#btn-volta {
+    background-color: #20bb35ee;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+    box-shadow: 3px 3px 20px rgba(15, 172, 36, 0.445);
+
+}
+
+#btn-volta:hover {
+    filter: brightness(1.2);
+}
+
+
+@media (min-width: 768px) {
+
+    .logo {
+        width: 500px;
+    }
+
+    .botoes {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    button {
+        width: 150px;
+        height: 80px;
+        font-size: 20px;
+    }
+    #info-digimon {
+    text-align: center;
+    padding: 10px;
+    max-width: 600px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.089);
+}
+
+#info-digimon h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+#desc-digimon {
+    text-align:left;
+    font-size: 22px;
+    line-height: 2.0;
+}
+
+.container-info {
+    display: flex;  
+    width: 600px;
+    align-items: center;
+
+}
+
+#info-digimon button {
+    height: 50px;
+    width: 95px;
+}
+
+#img-digimon { 
+    width: 350px;   
+    height: 450px;   
+    object-fit: contain; 
+    display: block;
+    border-radius: 15px;
+    
+}
+
+}
